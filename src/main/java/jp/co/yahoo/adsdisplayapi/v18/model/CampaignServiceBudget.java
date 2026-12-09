@@ -80,7 +80,7 @@ public class CampaignServiceBudget {
   }
 
   /**
-   * &lt;div lang&#x3D;\&quot;ja\&quot;&gt;共有予算IDです。&lt;br&gt; ADDおよびSET時、個別予算を設定する場合、このフィールドは設定不可となり、共有予算を設定する場合、必須となります。また、amountと同時に設定することはできません。 &lt;/div&gt; &lt;div lang&#x3D;\&quot;en\&quot;&gt;CampaignBudget ID.&lt;br&gt; In ADD and SET operation, this field is not allowed when setting individual budgets, and is required when setting shared budgets. This field cannot be set at the same time as amount. &lt;/div&gt; 
+   * &lt;div lang&#x3D;\&quot;ja\&quot;&gt;共有予算IDです。&lt;br&gt; ADDおよびSET時、個別予算を設定する場合、このフィールドは設定不可となり、共有予算を設定する場合、必須となります。また、amountと同時に設定することはできません。&lt;br&gt; 一つの共有予算に紐づけられるキャンペーン数の上限については、&lt;a href&#x3D;\&quot;https://ads-help.yahoo-net.jp/s/article/H000044674?language&#x3D;ja\&quot;&gt;こちら&lt;/a&gt;をご参照ください。上限を超えた場合は、&lt;code&gt;LT001: Over limit.&lt;/code&gt;が返されます。 &lt;/div&gt; &lt;div lang&#x3D;\&quot;en\&quot;&gt;CampaignBudget ID.&lt;br&gt; In ADD and SET operation, this field is not allowed when setting individual budgets, and is required when setting shared budgets. This field cannot be set at the same time as amount.&lt;br&gt; For the maximum number of campaigns that can be associated with a single shared budget, please refer to &lt;a href&#x3D;\&quot;https://ads-help.yahoo-net.jp/s/article/H000044674?language&#x3D;en_US\&quot;&gt;this page&lt;/a&gt;. If the limit is exceeded, &lt;code&gt;LT001: Over limit.&lt;/code&gt; is returned. &lt;/div&gt; 
    * @return campaignBudgetId
    */
   @jakarta.annotation.Nullable

@@ -101,7 +101,7 @@ public class ReportDefinitionServiceFieldValue {
   }
 
   /**
-   * Get fields
+   * &lt;div lang&#x3D;\&quot;ja\&quot;&gt;レポートで使用可能なフィールド情報の一覧です。&lt;/div&gt; &lt;div lang&#x3D;\&quot;en\&quot;&gt;A list of field information available for reports.&lt;/div&gt;
    * @return fields
    */
   @jakarta.annotation.Nullable
